@@ -1,0 +1,23 @@
+name: ChaosBlade
+version: '1.0.0'
+main: com.chaosblade.ChaosBlade
+api-version: '26.3'
+description: A netherite sword that scrambles your opponent's hotbar.
+commands:
+  chaosblade:
+    description: Give the Chaos Blade or reload the config
+    usage: /chaosblade <give [player]|reload>
+    aliases: [cblade]
+permissions:
+  chaosblade.use:
+    description: Allows using the Chaos Blade
+    default: true
+  chaosblade.give:
+    description: Allows giving the Chaos Blade
+    default: op
+  chaosblade.reload:
+    description: Allows reloading the config
+    default: op
+  chaosblade.immune:
+    description: Players with this permission can't be scrambled
+    default: false
