@@ -1,0 +1,30 @@
+# ChaosBlade configuration
+# After editing, run /chaosblade reload (no restart needed).
+# Sword appearance changes (name, lore, model) only apply to swords given AFTER the change.
+
+# Time before the same player can use the sword again (seconds).
+cooldown-seconds: 60
+
+# How far (in blocks) the sword can reach to find a target when you right-click.
+range: 6.0
+
+sword:
+  # Base item of the sword.
+  material: NETHERITE_SWORD
+  # Names and lore use MiniMessage formatting.
+  name: "<gradient:#7b2ff7:#f107a3>Chaos Blade"
+  lore:
+    - "<gray>Right-click a player to scramble their hotbar"
+    - "<dark_gray>Cooldown: 60s"
+  # Enchantment glint on the sword.
+  glow: true
+  # For a custom texture with a resource pack (1.21.4+ style), e.g. "chaosblade:chaos_blade".
+  # Empty = not used.
+  item-model: ""
+
+messages:
+  on-cooldown: "<red>Chaos Blade recharging: <yellow><seconds>s"
+  no-target: "<gray>No player in range."
+  immune: "<gray><player> can't be scrambled."
+  scrambled: "<light_purple>You scrambled <player>'s hotbar!"
+  victim: "<red>Your hotbar was scrambled!"
